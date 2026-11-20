@@ -1,0 +1,33 @@
+{
+  "name": "dsh-selfhost-chiller",
+  "version": "0.0.1",
+  "private": true,
+  "description": "自部署冷静器：盘点全部 DSH 会话的时长与速度，折算自部署运行时长与回本周期，帮你在上硬件之前先冷静。",
+  "type": "commonjs",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/**/*.js",
+    "lib/**/*.map",
+    "cordis.patch.yml",
+    "docs/**",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.19",
+    "dsh": "*"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}

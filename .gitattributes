@@ -1,0 +1,2 @@
+# 子仓的 bat 必须保持 CRLF 入库，否则 cmd 解析会炸（2026-10-17 ZCode 事故同因）
+*.bat -text

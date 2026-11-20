@@ -1,0 +1,3 @@
+- insert:
+    - id: selfhost-chiller
+      name: dsh-selfhost-chiller
