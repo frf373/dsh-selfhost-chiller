@@ -1,6 +1,2 @@
 node_modules/
 *.tgz
-# 以下为父仓/内部工作面，绝不入公开子仓（推送.bat 的 git add -A 也扫不进来）
-/交接.md
-/docs/
-/.scratch/
