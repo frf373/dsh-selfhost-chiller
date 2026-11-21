@@ -43,7 +43,6 @@ dsh-selfhost-chiller/
 │   ├── index.js          # Host 半侧（CJS，零构建手写）
 │   └── client.js         # Client 半侧（__ModuleLoader__ 形状，骨架期空实现）
 ├── install.mjs           # 一键安装（幂等，不杀 DSH）
-├── HANDOFF.md            # 交接文档（新会话从这里读）
 └── README.md
 ```
 
